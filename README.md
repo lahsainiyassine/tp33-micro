@@ -19,8 +19,14 @@ kubectl get svc -n lab-k8s
 ```
 Accès : `http://$(minikube ip):30080/api/hello`
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test && .\mvnw.cmd -DskipTests package`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - tp33-micro](screenshots/execution.png)
+### 1. Endpoints `/api/hello` et `/actuator/health` (`:8080`)
+![Endpoints `/api/hello` et `/actuator/health` (`:8080`)](screenshots/01-api-hello-actuator-live.png)
+
+### 2. Manifests Kubernetes (`ConfigMap`, `Deployment`, `Service`)
+![Manifests Kubernetes (`ConfigMap`, `Deployment`, `Service`)](screenshots/02-manifests-kubernetes.png)
+
+### 3. Build JAR & tests Spring Boot (`demo-k8s`)
+![Build JAR & tests Spring Boot (`demo-k8s`)](screenshots/03-build-jar-et-tests.png)
