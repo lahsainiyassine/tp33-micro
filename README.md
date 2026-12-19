@@ -18,3 +18,9 @@ kubectl get pods -n lab-k8s
 kubectl get svc -n lab-k8s
 ```
 Accès : `http://$(minikube ip):30080/api/hello`
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test && .\mvnw.cmd -DskipTests package`
+
+![Capture d'exécution - tp33-micro](screenshots/execution.png)
